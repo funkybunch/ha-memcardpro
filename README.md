@@ -42,7 +42,7 @@ linting and formatting, pytest runs the test suite, and pre-commit applies both
 Ruff checks through Core's `prek` runner. A minimum of Python 3.14 is required.
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements_test.txt
 ruff check .

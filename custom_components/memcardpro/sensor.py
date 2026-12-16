@@ -165,7 +165,8 @@ class MemCardProDiagnosticStringSensor(MemCardProCoordinatorEntity, SensorEntity
 class MemCardProFirmwareSensor(MemCardProDiagnosticStringSensor):
     """Represent installed firmware."""
 
-    _attr_device_class = SensorDeviceClass.FIRMWARE
+    if hasattr(SensorDeviceClass, "FIRMWARE"):
+        _attr_device_class = SensorDeviceClass.FIRMWARE
 
 
 class MemCardProRawStateSensor(MemCardProCoordinatorEntity, SensorEntity):
