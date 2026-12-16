@@ -19,7 +19,7 @@ This integration interfaces with stock/unmodified MemCard PRO devices. You can b
 
 ## Installation
 
-[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=https%3A%2F%2Fgithub.com%2Ffunkybunch%2Fha-memcardpro&category=integration&owner=%40funkybunch)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=ha-memcardpro&category=integration&owner=funkybunch)
 
 1. Install via the Home Assistant Marketplace.
 
