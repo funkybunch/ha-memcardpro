@@ -1,0 +1,6 @@
+{
+  "name": "MemCard Pro",
+  "content_in_root": false,
+  "homeassistant": "2026.12.2",
+  "render_readme": true
+}

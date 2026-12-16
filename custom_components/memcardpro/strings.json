@@ -1,0 +1,102 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to MemCard Pro",
+        "description": "Enter the device's local IP address. MemCard Pro communicates over HTTP on port 80.",
+        "data": {
+          "host": "IP address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the MemCard Pro. Confirm WebUI v1.0 is enabled and try again.",
+      "invalid_host": "Enter a valid IPv4 or IPv6 address without a URL or port."
+    },
+    "abort": {
+      "already_configured": "This MemCard Pro is already configured."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "status": {
+        "name": "Status"
+      },
+      "ftp_enabled": {
+        "name": "FTP enabled"
+      },
+      "auto_cloud_backup": {
+        "name": "Auto cloud backup"
+      },
+      "sd_card_mounted": {
+        "name": "SD card mounted"
+      }
+    },
+    "button": {
+      "next_channel": {
+        "name": "Next channel"
+      },
+      "previous_channel": {
+        "name": "Previous channel"
+      }
+    },
+    "number": {
+      "channel": {
+        "name": "Channel"
+      },
+      "brightness": {
+        "name": "Brightness"
+      }
+    },
+    "select": {
+      "display_saver_mode": {
+        "name": "Display saver mode"
+      }
+    },
+    "sensor": {
+      "active_game_name": {
+        "name": "Active game name"
+      },
+      "active_game_id": {
+        "name": "Active game ID"
+      },
+      "card_name": {
+        "name": "Card name"
+      },
+      "rssi": {
+        "name": "RSSI"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "sd_card_total": {
+        "name": "SD card total space"
+      },
+      "sd_card_available": {
+        "name": "SD card space available"
+      },
+      "startup_card": {
+        "name": "Startup card"
+      },
+      "firmware": {
+        "name": "Firmware"
+      },
+      "raw_current_state": {
+        "name": "Raw current state"
+      }
+    },
+    "switch": {
+      "load_last_card": {
+        "name": "Load last card on startup"
+      },
+      "flip_oled_display": {
+        "name": "Flip OLED display"
+      }
+    },
+    "update": {
+      "firmware_update": {
+        "name": "Firmware update"
+      }
+    }
+  }
+}
