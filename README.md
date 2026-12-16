@@ -1,6 +1,6 @@
 # MemCard Pro for Home Assistant
 
-Custom Home Assistant integration for 8BitMods MemCard PRO, MemCard PRO GC, and
+Home Assistant integration for 8BitMods MemCard PRO, MemCard PRO GC, and
 MemCard PRO2 devices.
 
 ## Compatibility
@@ -11,10 +11,19 @@ integration in Home Assistant.
 
 The device must expose its local API over HTTP. This integration is intended to connect directly to the MemCard Pro locally on port 80. HTTPS proxy traffic is currently not supported.
 
+## Required hardware
+
+This integration interfaces with stock/unmodified MemCard PRO devices. You can buy them from [8BitMods](https://8bitmods.com/accessories/memcard-pro/).
+
+**Disclaimer:** So far this integration has only been tested with the MemCard PRO GC model. If you are using a different model, please open issues or PRs with your data payloads and we will add support as we discover discrepancies.
+
 ## Installation
 
-Install this repository through HACS as a custom integration, restart Home
-Assistant, and add **MemCard Pro** from **Settings > Devices & services**.
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?repository=https%3A%2F%2Fgithub.com%2Ffunkybunch%2Fha-memcardpro&category=media_entertainment.gaming&owner=%40funkybunch)
+
+1. Install via the Home Assistant Marketplace.
+
+2. Add **MemCard Pro** from **Settings > Devices & services**.
 
 ## Configuration
 

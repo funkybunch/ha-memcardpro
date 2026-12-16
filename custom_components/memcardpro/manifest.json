@@ -1,6 +1,7 @@
 {
   "domain": "memcardpro",
   "name": "MemCard Pro",
+  "categories": ["media_entertainment.gaming", "diy_makers.boards_hardware"],
   "codeowners": ["@funkybunch"],
   "config_flow": true,
   "documentation": "https://github.com/funkybunch/ha-memcardpro",
