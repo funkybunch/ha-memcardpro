@@ -1,7 +1,7 @@
 # MemCard Pro for Home Assistant
 
 Home Assistant integration for 8BitMods MemCard PRO, MemCard PRO GC, and
-MemCard PRO2 devices.
+MemCard PRO2 devices. This is not an official integration and has no affiliation with 8BitMods or the MemCard PRO products.
 
 ## Compatibility
 
